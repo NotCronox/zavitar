@@ -2,6 +2,19 @@
 
 Todos los cambios notables de Zavitar se documentan en este archivo.
 
+## [0.4.1] - 2026-11-29
+
+### Corregido
+- Con varios videos, el aviso dice «Un archivo a la vez» (antes decía «imagen»).
+- Si pides una herramienta mientras se prepara la ventana de cortar video, te avisa que se está abriendo en vez de no hacer nada.
+- Una marca de agua con una letra que ninguna fuente puede dibujar da un error claro en vez de salir sin esa letra.
+- Cerrar o volver a abrir la guía mientras la práctica convierte ya no borra su carpeta a medias.
+- La ventana de cortar video siempre llega a abrirse aunque falle la lectura de la duración.
+- Uso de memoria más estable en sesiones largas (tareas internas terminadas se liberan).
+
+### Cambiado
+- Guía: al terminar la práctica, el texto lo celebra en vez de repetir la instrucción, y la animación deja leer el formato sobre el que pasa la foto.
+
 ## [0.4.0] - 2026-11-29
 
 ### Añadido
