@@ -8,12 +8,12 @@ Página del programa: <https://rasec-dev.pages.dev/zavitar/>
 
 ## Descargar
 
-Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.4.0.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
+Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.4.1.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
 
-También hay una versión portable (`Zavitar-0.4.0-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
+También hay una versión portable (`Zavitar-0.4.1-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.4.0.exe
+Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.4.1.exe
 ```
 
 > Zavitar aún no tiene firma digital (es una beta). Windows puede mostrar «Windows protegió tu PC»: elige **Más información → Ejecutar de todos modos**. Algunos antivirus pueden avisar porque usa un gancho de teclado y ratón para detectar el arrastre.
@@ -48,4 +48,4 @@ Código fuente de FFmpeg: en cada release, `Zavitar-<versión>-ffmpeg-source.zip
 
 ## English
 
-Zavitar is a free Windows tray app (beta 0.4) that converts files by drag-and-drop: drag a file, hold Shift, drop it on a format in the wheel next to the cursor. It also edits photos (crop, background, rounded corners, shadow), prepares photos for sharing (no location data, smaller, optional watermark), trims videos and merges PDFs. Everything runs locally; files are never uploaded. The only network request is a daily check of `version.json` on the product page for new versions (it sends only the app name and version, and can be turned off in Settings). Download `Zavitar-Setup-0.4.0.exe` from [Releases](https://github.com/NotCronox/zavitar/releases/latest). Requires Windows 10 (1809+) or 11, 64-bit. Not code-signed yet, so Windows SmartScreen may warn. FFmpeg is bundled as a separate GPL program; FFmpeg source is available on request at cogjo0729@gmail.com.
+Zavitar is a free Windows tray app (beta 0.4) that converts files by drag-and-drop: drag a file, hold Shift, drop it on a format in the wheel next to the cursor. It also edits photos (crop, background, rounded corners, shadow), prepares photos for sharing (no location data, smaller, optional watermark), trims videos and merges PDFs. Everything runs locally; files are never uploaded. The only network request is a daily check of `version.json` on the product page for new versions (it sends only the app name and version, and can be turned off in Settings). Download `Zavitar-Setup-0.4.1.exe` from [Releases](https://github.com/NotCronox/zavitar/releases/latest). Requires Windows 10 (1809+) or 11, 64-bit. Not code-signed yet, so Windows SmartScreen may warn. FFmpeg is bundled as a separate GPL program; FFmpeg source is available on request at cogjo0729@gmail.com.
