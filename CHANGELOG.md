@@ -2,12 +2,34 @@
 
 Todos los cambios notables de Zavitar se documentan en este archivo.
 
+## [0.4.0] - 2026-11-29
+
+### Añadido
+- Guía de 4 pasos en el primer arranque, con práctica sobre una foto de ejemplo; se vuelve a ver desde la bandeja.
+- Editar fotos: recorte con proporciones, fondo, margen, esquinas redondeadas y sombra, con vista previa en vivo.
+- Preparar para compartir: sin ubicación ni datos de la cámara, a 2048 o 1280 px, con marca de agua opcional.
+- Cortar video por inicio y fin, con corte preciso.
+- Unir dos o más PDF en uno.
+- Aviso de versión nueva (como mucho una vez al día; solo envía el nombre y la versión de la app; se apaga en Ajustes).
+
+### Cambiado
+- Los textos dicen «Mantén pulsada» la tecla en lugar de «pulsa».
+
+## [0.3.0] - 2026-11-14
+
+### Añadido
+- Herramientas por tipo de archivo, en un anillo que se abre desde la rueda: imagen (reducir, tamaños, comprimir, quitar metadatos, rotar, voltear, grises, aplanar transparencia), PDF (comprimir, quitar metadatos), audio (comprimir, normalizar, mono, quitar metadatos y carátula) y vídeo (comprimir, para WhatsApp/Discord, 1080p/720p, quitar audio, extraer audio, quitar metadatos, GIF).
+- Menú del Explorador «Convertir con Zavitar» (por usuario, sin administrador).
+- Historial de las últimas 50 conversiones en la bandeja, con abrir y deshacer (a la Papelera de reciclaje).
+- Ajustes: formatos visibles y su orden, tecla de activación y modo «mantener pulsada», atajo para pausar, calidad JPG y MP3, acción sobre el original, quitar metadatos siempre, sonido, aviso de lotes, contraste alto, exportar e importar ajustes.
+- Primer arranque de 3 pasos, aviso de extensión que no coincide y «copiar diagnóstico».
+
 ## [0.2.0] - 2026-10-28
 
 ### Añadido
 - Apariencia: tema de la interfaz **Automático** (sigue al modo claro u oscuro de Windows), **Oscuro** o **Claro**, y transparencia de la rueda ajustable. Se abre desde la bandeja.
 - Ventana de **Ajustes** desde la bandeja: calidad de conversión (**Alta**, **Equilibrada** o **Ligera**), carpeta de salida, plantilla de nombre de archivo y formato favorito de la rueda.
-- Pausar y reanudar la cola desde la bandeja.
+- Pausar y reanudar la activación de la rueda desde la bandeja (los trabajos ya iniciados siguen su curso).
 - Botón **Cancelar** en la ventana de progreso.
 - Aviso al terminar con el botón «mostrar en la carpeta».
 - PDF a imágenes: todas las páginas en una carpeta, o solo un rango de páginas.
