@@ -1,19 +1,19 @@
 # Zavitar
 
-**Convierte cualquier archivo con un arrastre.** Programa gratuito para Windows (beta 0.2).
+**Convierte cualquier archivo con un arrastre.** Programa gratuito para Windows (beta 0.4).
 
-Arrastra un archivo, mantén **Shift** y suéltalo sobre el formato que necesitas en la rueda que aparece junto al cursor. Zavitar guarda la copia junto al original: sin abrir programas y sin subir nada a internet.
+Arrastra un archivo, mantén pulsada **Shift** y suéltalo sobre el formato que necesitas en la rueda que aparece junto al cursor. Zavitar guarda la copia junto al original: sin abrir programas y sin subir nada a internet. La primera vez, una guía corta te enseña el gesto.
 
 Página del programa: <https://rasec-dev.pages.dev/zavitar/>
 
 ## Descargar
 
-Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.2.0.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
+Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.4.0.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
 
-También hay una versión portable (`Zavitar-0.2.0-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
+También hay una versión portable (`Zavitar-0.4.0-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.2.0.exe
+Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.4.0.exe
 ```
 
 > Zavitar aún no tiene firma digital (es una beta). Windows puede mostrar «Windows protegió tu PC»: elige **Más información → Ejecutar de todos modos**. Algunos antivirus pueden avisar porque usa un gancho de teclado y ratón para detectar el arrastre.
@@ -23,23 +23,22 @@ Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.2.0.exe
 - Windows 10 (1809 o posterior) u 11, de 64 bits. No necesitas nada más.
 - Opcional: las extensiones «HEIF» y «HEVC» de Microsoft Store para fotos HEIC; un codificador H.264 del equipo para video a MP4 (en ediciones N de Windows, el Media Feature Pack).
 
-## Formatos
+## Qué hace
 
-- **Imágenes:** JPG, PNG, WEBP, HEIC, AVIF, TIFF, BMP, GIF, SVG (como origen) y PDF.
-- **PDF:** a PNG o JPG (primera página), a TXT, y de imagen a PDF.
-- **Audio:** MP3, M4A, WAV, FLAC, OGG, OPUS.
-- **Video:** MP4, MKV, WEBM, MOV, AVI, GIF y extracción de audio.
+- **Convertir** imágenes (JPG, PNG, WEBP, HEIC, AVIF, TIFF, BMP, GIF, SVG como origen), PDF (a PNG/JPG por páginas, a TXT, a DOCX solo texto, imágenes a PDF), DOCX (a TXT, a PDF con Word), audio (MP3, M4A, WAV, FLAC, OGG, OPUS) y video (MP4, MKV, WEBM, MOV, AVI, GIF, extraer audio).
+- **Herramientas** en un anillo de la rueda: reducir, comprimir, rotar, quitar metadatos, normalizar audio, video para WhatsApp/Discord y más.
+- **Nuevo en la 0.4:** editar fotos (recorte, fondo, margen, esquinas, sombra), preparar fotos para compartir (sin ubicación, más pequeñas, con marca de agua opcional), cortar video y unir PDF.
+- Menú «Convertir con Zavitar» en el Explorador, historial con deshacer y ajustes.
 
 ## Limitaciones de la beta
 
-- Un PDF de varias páginas pasado a imagen genera solo la primera página.
-- Aún no convierte documentos Word ni EPUB, ni tiene opciones de calidad.
 - No funciona al arrastrar desde aplicaciones ejecutadas como administrador.
+- De DOCX a PDF hace falta Microsoft Word. Todavía no convierte EPUB.
 - HEIC necesita las extensiones de Microsoft Store (reinicia Zavitar tras instalarlas).
 
 ## Privacidad
 
-Todo se procesa en tu equipo. Zavitar no se conecta a internet ni recoge datos.
+Todo se procesa en tu equipo: tus archivos nunca se suben. Zavitar no recoge datos. Lo único que hace en internet es leer, como mucho una vez al día, `https://rasec-dev.pages.dev/zavitar/version.json` para avisarte de versiones nuevas; esa petición solo lleva el nombre y la versión del programa. Se apaga en Ajustes → Actualizaciones.
 
 ## Licencias
 
@@ -49,4 +48,4 @@ Código fuente de FFmpeg: en cada release, `Zavitar-<versión>-ffmpeg-source.zip
 
 ## English
 
-Zavitar is a free Windows tray app (beta 0.2) that converts files by drag-and-drop: drag a file, hold Shift, drop it on a format in the wheel next to the cursor. Everything runs locally; nothing is uploaded. Download `Zavitar-Setup-0.2.0.exe` from [Releases](https://github.com/NotCronox/zavitar/releases/latest). Requires Windows 10 (1809+) or 11, 64-bit. Not code-signed yet, so Windows SmartScreen may warn. FFmpeg is bundled as a separate GPL program; FFmpeg source is available on request at cogjo0729@gmail.com.
+Zavitar is a free Windows tray app (beta 0.4) that converts files by drag-and-drop: drag a file, hold Shift, drop it on a format in the wheel next to the cursor. It also edits photos (crop, background, rounded corners, shadow), prepares photos for sharing (no location data, smaller, optional watermark), trims videos and merges PDFs. Everything runs locally; files are never uploaded. The only network request is a daily check of `version.json` on the product page for new versions (it sends only the app name and version, and can be turned off in Settings). Download `Zavitar-Setup-0.4.0.exe` from [Releases](https://github.com/NotCronox/zavitar/releases/latest). Requires Windows 10 (1809+) or 11, 64-bit. Not code-signed yet, so Windows SmartScreen may warn. FFmpeg is bundled as a separate GPL program; FFmpeg source is available on request at cogjo0729@gmail.com.
