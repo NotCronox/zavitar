@@ -2,6 +2,22 @@
 
 Todos los cambios notables de Zavitar se documentan en este archivo.
 
+## [0.5.0] - 2026-11-30
+
+### Añadido
+- Rueda de herramientas con abanico: botones siempre en el mismo sitio por tipo de archivo; lo que no sirve se ve apagado y dice por qué.
+- Elegir peso… (no pasa de ese peso) para imágenes, PDF, audio y video, y Elegir medida… para imágenes.
+- Comprimir poco, medio o fuerte también en audio y PDF.
+- Editar audio: cortar, quitar silencios, tapar con un pitido, escuchar, mono y volumen por lado.
+- Editar video: cortar, encuadre, velocidad, dividir en partes y guardar una imagen.
+- Organizar páginas de un PDF: reordenar, quitar y separar en varios PDF.
+- Unir videos.
+- Formatos AIFF, WMA y WMV.
+
+### Cambiado
+- Unir PDF abre una lista para elegir el orden antes de unir.
+- «Cortar video» pasa a ser «Editar video».
+
 ## [0.4.1] - 2026-11-29
 
 ### Corregido
