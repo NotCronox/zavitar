@@ -2,6 +2,13 @@
 
 Todos los cambios notables de Zavitar se documentan en este archivo.
 
+## [0.5.1] - 2026-12-09
+
+### Cambiado
+- Ajustes rediseñados: ventana ancha con menú lateral de seis secciones (Apariencia y rueda, Conversión y salida, Formatos, Atajos y sistema, Avisos y respaldo, Historial), tarjetas y guardado al instante. Muestra la memoria que usa Zavitar.
+- Menú de la bandeja reducido a «Tecla: Mayús (Shift)», «Ajustes…» y «Salir»; idioma, iniciar con Windows, pausar, historial, guía y estado del sistema pasan a Ajustes.
+- La tecla para mostrar la rueda se llama «Mayús (Shift)» en español.
+
 ## [0.5.0] - 2026-11-30
 
 ### Añadido
