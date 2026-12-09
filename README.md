@@ -2,18 +2,18 @@
 
 **Convierte cualquier archivo con un arrastre.** Programa gratuito para Windows (beta 0.5).
 
-Arrastra un archivo, mantén pulsada **Shift** y suéltalo sobre el formato que necesitas en la rueda que aparece junto al cursor. Zavitar guarda la copia junto al original: sin abrir programas y sin subir nada a internet. La primera vez, una guía corta te enseña el gesto.
+Arrastra un archivo, mantén pulsada **Mayús (Shift)** y suéltalo sobre el formato que necesitas en la rueda que aparece junto al cursor. Zavitar guarda la copia junto al original: sin abrir programas y sin subir nada a internet. La primera vez, una guía corta te enseña el gesto.
 
 Página del programa: <https://rasec-dev.pages.dev/zavitar/>
 
 ## Descargar
 
-Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.5.0.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
+Ve a [Releases](https://github.com/NotCronox/zavitar/releases/latest) y baja **`Zavitar-Setup-0.5.1.exe`**: doble clic y listo. Se instala solo para tu usuario, sin permisos de administrador.
 
-También hay una versión portable (`Zavitar-0.5.0-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
+También hay una versión portable (`Zavitar-0.5.1-win-x64.zip`) con scripts de instalación. Los hashes SHA256 están en `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.5.0.exe
+Get-FileHash -Algorithm SHA256 .\Zavitar-Setup-0.5.1.exe
 ```
 
 > Zavitar aún no tiene firma digital (es una beta). Windows puede mostrar «Windows protegió tu PC»: elige **Más información → Ejecutar de todos modos**. Algunos antivirus pueden avisar porque usa un gancho de teclado y ratón para detectar el arrastre.
