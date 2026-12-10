@@ -2,6 +2,21 @@
 
 Todos los cambios notables de Zavitar se documentan en este archivo.
 
+## [0.6.0] - 2026-12-09
+
+### Añadido
+- Una sola ventana «Editar» con modos: Recortar y fondo, Luz y color, Anotar, Censurar y Datos. Nada se aplica hasta «Guardar»; deshacer y rehacer en todos los modos.
+- Luz y color: exposición, brillo, contraste, altas luces, sombras, blancos, negros, gamma, temperatura y tinte, con respuesta inmediata.
+- Anotar: flecha, rectángulo, óvalo, línea, trazo libre, resaltador, texto y números, en 6 colores y 3 grosores; se pueden mover, cambiar de tamaño y borrar hasta guardar.
+- Censurar: bloque negro, pixelado grueso o desenfoque fuerte en zonas rectangulares u ovaladas; el resultado no conserva la miniatura oculta del original.
+- Datos: ver y quitar la ubicación, la cámara, la fecha, la descripción y el autor; cambiar la fecha, la descripción y el autor. También «Datos de la foto…» en el menú del Explorador.
+- Collage con 2 a 9 fotos: plantillas, proporción, separación, esquinas y fondo.
+- Leer código: muestra el texto de los códigos QR de una foto; «Abrir enlace» solo para enlaces web y enseñando el dominio real.
+
+### Cambiado
+- «Quitar ubicación» también la quita del XMP, de los textos de PNG y de la segunda imagen que guardan algunas cámaras.
+- Al guardar una foto editada se quitan la miniatura oculta y los datos internos de la cámara.
+
 ## [0.5.1] - 2026-12-09
 
 ### Cambiado
